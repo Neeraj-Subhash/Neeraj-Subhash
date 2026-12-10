@@ -60,7 +60,7 @@
 
 - 🔥 Arduino-based Fire & Gas Detection System
 - 🦾 ESP32 Sensor-based Assistive Technology
-- 📡 SmartHelmet (Alcohol and Fire Detection)
+- 📡 SmartHelmet System(Alcohol and Fire Detection)
 
 ---
 
