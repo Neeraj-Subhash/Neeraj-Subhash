@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey, I'm Neeraj! 👋
+![Hey, I'm Neeraj! 👋](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=2000&color=E6EDF3&center=true&vCenter=true&width=500&height=55&lines=Hey%2C+I%27m+Neeraj%21+%F0%9F%91%8B)
 
 ### Electronics & Communication Engineer | Embedded Systems | IoT
 
@@ -24,7 +24,7 @@ I'm a third-year Electronics & Communication Engineering student at CUSAT, curio
 
 ## 💻 Tech Stack
 
-## 💻 Languages
+### 💻 Languages
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -34,15 +34,15 @@ I'm a third-year Electronics & Communication Engineering student at CUSAT, curio
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 
-**Hardware & Embedded**
+### Hardware & Embedded
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
-**Tools**
 
 
-## 🛠️ Tools & Platforms
+
+### 🛠️ Tools & Platforms
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
@@ -61,7 +61,7 @@ I'm a third-year Electronics & Communication Engineering student at CUSAT, curio
 
 - 🔥 Arduino-based Fire & Gas Detection System
 - 🦾 ESP32 Sensor-based Assistive Technology
-- 📡 SmartHelmet System(Alcohol and Fire Detection)
+- 📡 SmartHelmet System (Alcohol and Fire Detection)
 - 🔌 Temperature Controlled DC-Fan
 
 ---
@@ -70,6 +70,6 @@ I'm a third-year Electronics & Communication Engineering student at CUSAT, curio
 
 
 <div align="center">
-**Thanks for visiting! ⭐**
+<strong>Thanks for visiting! ⭐</strong>
 
 </div>
