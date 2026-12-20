@@ -13,12 +13,13 @@
 
 ## 🚀 About Me
 
-- 🎓 3rd Year Electronics & Communication Engineering student at CUSAT.
-- 🔌 Interested in Embedded Systems, IoT and Electronics.
-- 💻 Working with Arduino, ESP32 and sensor-based systems.
-- 🛠️ Exploring hardware-software integration and real-world engineering.
-- 🌱 Always learning and building something new.
+I'm a third-year Electronics & Communication Engineering student at CUSAT, curious about where hardware meets software.
 
+- 🔧 Building with Arduino, ESP32 and sensor-based systems.
+- 🌐 Exploring embedded systems, IoT and electronics.
+- ⚙️ Bringing hardware and software together for real-world engineering.
+- 🌱 Always learning, experimenting and building something new.
+  
 ---
 
 ## 💻 Tech Stack
